@@ -1,0 +1,77 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #e0f7fa;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+  }
+  
+  .conditional-container {
+    background: #fff0f5;
+    padding: 30px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+    width: 350px;
+  }
+  
+  /* Input */
+  .conditional-container input {
+    width: 80%;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    border: 2px solid #ffb6c1;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  
+  .conditional-container input:focus {
+    outline: none;
+    border-color: #ff69b4;
+    box-shadow: 0 0 12px rgba(255,105,180,0.3);
+  }
+  
+  /* دکمه‌ها */
+  .conditional-container button {
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 20px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+  }
+  
+  /* دکمه Enter */
+  .conditional-container button:nth-child(2) {
+    background: linear-gradient(135deg, #00bcd4, #4dd0e1);
+    color: white;
+  }
+  
+  .conditional-container button:nth-child(2):hover {
+    transform: translateY(-3px) rotate(-3deg) scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  }
+  
+  /* دکمه Exit */
+  .conditional-container button:nth-child(3) {
+    background: linear-gradient(135deg, #ff5252, #ff8a65);
+    color: white;
+  }
+  
+  .conditional-container button:nth-child(3):hover {
+    transform: translateY(-3px) rotate(3deg) scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  }
+  
+  /* پیام خوش آمد */
+  .conditional-container p {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
